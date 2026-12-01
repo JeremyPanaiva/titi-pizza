@@ -1,0 +1,18 @@
+/* Ajustements propres à Titi Pizza (copiés après le gabarit). */
+/* Photo de pizza très claire (fromage jaune, oignons blancs) : on l'assombrit un peu plus,
+   et une bande sombre en haut garde le menu lisible sur ordinateur. */
+.v-hero-centre .hero-media::after {
+  background:
+    linear-gradient(180deg, rgba(var(--bg-rgb), .70) 0%, rgba(var(--bg-rgb), 0) 22%),
+    radial-gradient(ellipse at 50% 62%, rgba(var(--bg-rgb), .80) 0%, rgba(var(--bg-rgb), .45) 60%, rgba(var(--bg-rgb), .30) 100%),
+    linear-gradient(0deg, var(--night) 0%, rgba(var(--bg-rgb), 0) 28%);
+}
+@media (min-width: 960px) {
+  .v-hero-centre .hero-media::after {
+    background:
+      linear-gradient(180deg, rgba(var(--bg-rgb), .75) 0%, rgba(var(--bg-rgb), 0) 18%),
+      radial-gradient(ellipse at 50% 70%, rgba(var(--bg-rgb), .82) 0%, rgba(var(--bg-rgb), .50) 55%, rgba(var(--bg-rgb), .35) 100%),
+      linear-gradient(0deg, var(--night) 0%, rgba(var(--bg-rgb), 0) 25%);
+  }
+  .v-hero-centre .hero-media img { object-position: 50% 45%; }
+}

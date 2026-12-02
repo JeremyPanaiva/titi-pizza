@@ -595,3 +595,7 @@ body { transition: background-color .4s, color .4s; }
 }
 /* « centre » : surtitre clair, toujours lisible sur la photo */
 .v-hero-centre .hero .kicker { color: var(--photo-text); opacity: .9; }
+
+/* Nom dans la barre du haut : jamais coupé en deux (ex. « SAINT- / CANNAT ») ; trop long -> short_name dans restaurant.json */
+.brand { min-width: 0; }
+@media (max-width: 959px) { .topbar .brand-name { font-size: clamp(18px, 5.4vw, 26px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; } }
